@@ -1,0 +1,20 @@
+Our own code and texts are under the MIT licence (LICENSE). These parts come from others:
+
+data/plurals/old_plural.py
+    The plural rules of inflection 0.6.1, (c) Janne Vanhala, MIT licence (licenses/inflection.txt). They are a port of
+    the rules of Ruby on Rails, (c) David Heinemeier Hansson, MIT licence (licenses/rails.txt).
+data/plurals/old_plural.js
+    pluralize 8.0.0, (c) Blake Embrey, MIT licence (licenses/pluralize.txt).
+data/plurals/rewrites/, data/plurals/uncounted/, data/plurals/records/ and data/reader/records/
+    Written by Claude. The records also hold copies of the two old programs above, where a run printed them. The files of the tasks "port" and "view" were made with one of the two old programs above
+    in the folder, and the files of the task "name" contain rules that go back to them. So the same two notices stay with them.
+data/plurals/questions.json and data/plurals/practice/questions.json
+    Nouns and their right plurals from three sources, changed by us (selected, cut and joined). Because of the first
+    source these two files are under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/), not under MIT.
+    - UniMorph English (https://github.com/unimorph/eng), CC BY-SA 3.0.
+    - AGID 4 by Kevin Atkinson, with the notices of its own sources (licenses/agid.txt).
+    - WordNet 3.1, Princeton University (licenses/wordnet.txt).
+data/encodings/questions.json
+    Country names in many languages from the Unicode CLDR, taken from the package Babel (licenses/unicode-cldr.txt).
+
+All other files in data/ hold only questions, lists, answers of programs and our results.

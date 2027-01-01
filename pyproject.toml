@@ -1,0 +1,18 @@
+[project]
+name = "same-mistakes"
+version = "1.0.0"
+description = "Is an AI rewrite still the old program? Two programs that make the same odd mistakes are related."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
