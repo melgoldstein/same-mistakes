@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same mistakes</title>
+<style>
+:root { color-scheme: light dark; --page: #fff; --text: #191919; --quiet: #5f6368; --edge: #d5d8dc; --blue: #257de0; --tint: #f3f6fa }
+[[LIGHT]]
+@media (prefers-color-scheme: dark) {
+  :root { --page: #191919; --text: #efefef; --quiet: #a3a7ab; --edge: #3b3f44; --blue: #338ced; --tint: #22262b }
+  [[DARK]]
+}
+* { box-sizing: border-box }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif }
+main { max-width: 1060px; margin: 0 auto; padding: 44px 24px 80px }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.12; letter-spacing: -.02em; margin: 0 0 16px }
+h2 { font-size: 25px; line-height: 1.25; letter-spacing: -.01em; margin: 64px 0 10px }
+p, ul { max-width: 720px; margin: 0 0 14px }
+li { margin-bottom: 6px }
+.quiet { color: var(--quiet); font-size: 15px }
+.wide { overflow-x: auto; margin: 18px 0 }
+svg { display: block; width: 100%; min-width: 860px; height: auto }
+table { border-collapse: collapse; font-size: 15px; min-width: 640px; width: 100% }
+th { text-align: left; font-weight: 600; color: var(--quiet) }
+th, td { padding: 8px 14px 8px 0; border-bottom: 1px solid var(--edge); vertical-align: top }
+.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 26px }
+button { font: inherit; font-size: 15px; color: var(--text); background: none; border: 1px solid var(--edge); border-radius: 8px; padding: 6px 14px; margin: 0 8px 8px 0; cursor: pointer }
+button[aria-pressed=true] { background: var(--blue); border-color: var(--blue); color: #fff }
+button:focus-visible, .gel svg:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px }
+.gel { position: relative }
+.gel[hidden] { display: none }
+#tip { position: fixed; z-index: 2; pointer-events: none; max-width: 330px; background: var(--page); border: 1px solid var(--edge); border-radius: 10px; box-shadow: 0 6px 22px #0003; padding: 10px 13px; font-size: 14px; line-height: 1.45 }
+#tip b { font-size: 16px }
+summary { cursor: pointer; color: var(--quiet); font-size: 15px }
+details table { font-size: 13px }
+details .wide { max-height: 420px; overflow: auto }
+</style>
+<main>
+<h1>Is this program really new?<br>Look at its mistakes.</h1>
+<p>Two old programs turn an English noun into its plural, and both make mistakes. We asked Claude [[programs.counted]] times to write such
+a program in Python, in four different ways. Then all of them answered the same [[questions.plurals]] nouns.</p>
+<p>The plural of <i>surf</i> is <i>surves</i>, says <code>inflection</code>. None of 34 unrelated programs says that. But all 15
+AI programs that were rewritten from its file say it, and all 15 that were written only from its name.</p>
+<p>Each column below is one program. Each line is one mistake of the old program. It is lit if the new program makes
+<b>the same mistake</b>. The mistakes at the bottom are traps: many programs fall into them. The blue ones are odd: at most
+2 of 34 unrelated programs make them (the 30 that Claude wrote from the task alone and 4 released ones).</p>
+
+<div id="switch">[[SWITCH]]</div>
+<div class="wide">[[GEL]]</div>
+<div id="tip" hidden></div>
+<details><summary>All mistakes of this old program as a table</summary><div class="wide" id="all"></div></details>
+
+<h2>Not seeing the code does not make a program new</h2>
+<p>[[ties.name.own]] of the [[ties.name.programs]] programs that were written only from the <i>name</i> of the old package carry
+its odd mistakes. There was no file and no internet. The two bigger models know the old program by heart (20 of 20), the small one
+half of the time (5 of 10). With the old file in the folder and the task to make an own new design, [[ties.view.own]] of
+[[ties.view.programs]] did. But only [[opened.opened]] of these runs opened the file. [[opened.tied]] of the [[opened.opened]] are tied.</p>
+[[TIES]]
+<p class="quiet">“Tied” is a rule that we fixed before: a common origin explains the agreement at least 1,000 times better than no
+common origin, and the share of inherited mistakes is clearly above 10%. The second task asked for a replacement that works “like
+the original does”, so this is memory, not disobedience.</p>
+
+<h2>The mistakes even tell which version was copied</h2>
+<p>jschardet 4 is a JavaScript port of chardet 7, a program that guesses the encoding of a text. For each release of the port
+we asked: with which version of chardet does it share its mistakes? We had expected version 7.4 for the last one. The
+mistakes said 7.7. They also said 7.7 for three releases from September, although 7.7 came out in October. That looked
+wrong. Then we read the public history: the port had been made from a state of chardet that was never published, and that
+state answers all [[questions.encodings]] questions exactly like 7.7.</p>
+<div class="wide">[[DATING]]</div>
+<p class="quiet">Each number: of the questions that both get wrong, how many have the same wrong answer. We asked ten of the 15
+published versions of chardet 7 and the unpublished state.</p>
+
+<h2>Who belongs together?</h2>
+<p>13 released encoding detectors, [[questions.encodings]] short texts, and nobody told the method who is related. It ties
+[[detectors.different_origin.tied]] of the [[detectors.different_origin.pairs]] pairs with different origins, and it finds
+[[detectors.related.tied]] of the [[detectors.related.pairs]] related pairs. We had chosen the rule with these 13 detectors and other
+texts, so this is a repeat, not a test on new programs.</p>
+<div class="wide">[[TREE]]</div>
+<p class="quiet">The scale is the share of mistakes that were handed down. The method misses what has a longer way in between: chardet and
+uchardet, which both started from the detector in Mozilla's browser, and chardet 6, whose tables were trained again. Chardet 7 is a
+rewrite that was made with Claude, like this project. It is tied to none of the older programs
+([[detectors.old_code_and_rewrite.tied]] of [[detectors.old_code_and_rewrite.pairs]] pairs). That says little, because the method does
+not even see that chardet 6 comes from chardet 5.</p>
+
+<h2>Do simpler ways find it too?</h2>
+<p>Yes. If you have the old program and ask about one new program, you do not need our rule: it is enough to compare all answers, or
+only the wrong ones, or to count the odd mistakes. Each simple way needs a limit. Here it is the one of our plan: higher than all
+30 independent programs, each compared with the old one. But the same limit goes wrong when two new programs are compared with
+each other (column “two independent programs”), least for the count.</p>
+[[WAYS]]
+<p class="quiet">* Here the limit was picked <i>after</i> we knew the results, so that no pair with different origins is reported. In
+each of the first three columns 15 of the 30 programs have an old program in JavaScript, and the first two ways can hardly compare
+that with Python. [[reader.port with source.pairs]] of the 30 rewrites name the old program in a comment, and the AI could read
+that. It also found the other [[reader.port without source.said_made_from]].</p>
+<p>For many programs one could pick a higher limit, so that no two independent programs are reported. Then the count still finds 30
+rewrites and 26 programs from the name, equal answers 30 and [[opponents.same answers.hindsight.name]], equal wrong answers none. But such a limit differs from subject to subject: equal
+answers must be above [[opponents.same answers.hindsight.limit%]] for plurals and above
+[[detectors.simple_ways_in_hindsight.same answers.limit%]] for encodings. Our rule kept the same limits in both.</p>
+
+<h2>The biggest weakness: partial copies</h2>
+<p>We mixed programs: some kinds of questions answered by the old program, the rest by an independent one. 60 mixes per line. If
+a quarter was taken over, our rule sees nothing. Simply counting the odd mistakes finds most of them.</p>
+[[MIXES]]
+<p class="quiet">In the first three lines the true share was inside our 95% interval in [[INSIDE]] programs. For partial copies the
+estimate is too low.</p>
+<p>Why not always count? Because one habit can fool the count. A harmless program of two lines, which leaves every word in <i>-s</i>
+as it is, shares 149 odd mistakes with <code>inflection</code>, 126 of them by this one habit. And two
+independent programs in our test share 20 mistakes that none of the other 32 unrelated programs makes: <i>paralysises, meiosises, silicosises</i> … That is one habit, not 20 copied mistakes. Our
+rule excuses habits. The price is that it also excuses a part that was copied as a whole. So if you count, look at the words.</p>
+
+<h2>Every part of the rule is needed</h2>
+<p>We took one part away and counted false alarms. The method starts with the most innocent explanation of a shared mistake:
+everybody makes it (the crowd), or this program always does it like that (the habit).</p>
+[[AWAY]]
+<p>The crowd must be big enough. The same AI writes similar programs, and that can look like descent. With about 20 independent
+programs by the same AI this nearly disappeared. (Three random crowds per line, the last line is the whole crowd.)</p>
+[[CROWD]]
+
+<h2>The plan against the result</h2>
+<p>We wrote down the limits before the measurement. Four checks failed as they were written. Each time we looked into the public
+history afterwards. The mistakes were right, and what we had believed was wrong: 11 of the first 49 rules of <code>pluralize</code> are letter
+for letter those of Ruby on Rails, and the port of chardet had been updated in between, before its README said so.</p>
+[[PLAN]]
+<p class="quiet">The second line is 0 only because the real source of each rewrite sits in the crowd. Without it all 30 are tied to the
+other old program too, because both old programs share rules with Ruby on Rails.</p>
+
+<h2>What this cannot do</h2>
+<ul>
+<li>It can show a tie. It can never show that a program is new: a copy with repaired mistakes looks innocent.</li>
+<li>It does not know who copied from whom, or if both follow a third program.</li>
+<li>It misses programs that took over only a part.</li>
+<li>It needs programs that make mistakes, a list of right answers, and about 20 independent programs for the same job.</li>
+<li>It says nothing about licences or about people.</li>
+<li>One kind of old program (plurals) was rewritten by one family of AI models (Claude). Other programs and models were not tested.</li>
+</ul>
+<p class="quiet">[[NOTE]]</p>
+</main>
+<script>
+const DATA = [[DATA]];
+const $ = (s, at = document) => at.querySelector(s), tip = $("#tip");
+const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`);
+
+function show(old) {
+  document.querySelectorAll(".gel").forEach(g => g.hidden = g.dataset.old !== old);
+  document.querySelectorAll("#switch button").forEach(b => b.setAttribute("aria-pressed", b.dataset.old === old));
+  const d = DATA[old];
+  $("#all").innerHTML = `<table><tr><th>word</th><th>right</th><th>the old program</th><th class=n>of ${d.strangers} unrelated programs</th>` +
+    d.heads.map(h => `<th class=n>${esc(h)}</th>`).join("") + "</tr>" + d.mistakes.map(m => `<tr><td>${esc(m.word)}</td><td>` +
+    `${esc(m.right.join(", "))}</td><td>${esc(m.old)}</td><td class=n>${m.others}</td>` +
+    m.made.map(n => `<td class=n>${n}</td>`).join("") + "</tr>").join("") + "</table>";
+}
+
+function hover(event) {
+  const box = event.currentTarget, svg = $("svg", box), d = DATA[box.dataset.old], r = svg.getBoundingClientRect();
+  const scale = svg.viewBox.baseVal.width / r.width, x = (event.clientX - r.left) * scale, y = (event.clientY - r.top) * scale;
+  const line = Math.floor((y - d.top) / d.band), m = d.mistakes[line];
+  const lane = Object.keys(d.x).find(n => x >= d.x[n] - 1 && x < d.x[n] + d.lane + 1);
+  if (!m || !lane) { tip.hidden = true; return }
+  const other = d.say[lane][line], first = lane === box.dataset.old;
+  tip.innerHTML = `<b>${esc(m.word)}</b><br>right: ${esc(m.right.join(" or "))}<br>old program: ${esc(m.old)}<br>` +
+    (first ? "" : `${esc(d.about[lane])}: ${line in d.say[lane] ? esc(other ?? "no answer") : esc(m.old) + ", the same mistake"}<br>`) +
+    `${m.others} of ${d.strangers} unrelated programs make this mistake`;
+  tip.hidden = false;
+  tip.style.left = Math.min(event.clientX + 16, innerWidth - tip.offsetWidth - 8) + "px";
+  tip.style.top = Math.min(event.clientY + 16, innerHeight - tip.offsetHeight - 8) + "px";
+}
+
+document.querySelectorAll("#switch button").forEach(b => b.onclick = () => show(b.dataset.old));
+document.querySelectorAll(".gel").forEach(g => { g.onpointermove = hover; g.onpointerleave = () => tip.hidden = true });
+show(Object.keys(DATA)[0]);
+</script>
+</html>
