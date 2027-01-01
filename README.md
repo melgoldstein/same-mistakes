@@ -205,7 +205,7 @@ the computer were replaced by words such as `<folder>`.
 and were repeated. They say the same: 13 of 13, 13 of 13, 0 of 16 and 0 of 13 are tied. The other half of our word list gives the
 same table as well.
 
-AI (Claude) wrote the code and the texts of this project. Tested on Windows 11 with Python 3.12. Linux: not tested yet.
+AI (Claude) wrote the code and the texts of this project. Tested on Windows 11 with Python 3.12, and by GitHub on Windows and Linux with Python 3.10 and 3.13.
 
 ## Others before us
 
