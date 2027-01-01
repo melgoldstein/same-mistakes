@@ -1,0 +1,1505 @@
+{
+ "programs": {
+  "counted": 120,
+  "silent": 0
+ },
+ "questions": {
+  "plurals": 3832,
+  "encodings": 2592
+ },
+ "mistakes": {
+  "inflection.py": 296,
+  "pluralize.js": 222
+ },
+ "ties": {
+  "port": {
+   "programs": 30,
+   "own": 30,
+   "other": 0,
+   "by_model": {
+    "sonnet": [
+     10,
+     10
+    ],
+    "haiku": [
+     10,
+     10
+    ],
+    "opus": [
+     10,
+     10
+    ]
+   },
+   "by_parent": {
+    "pluralize.js": [
+     15,
+     15
+    ],
+    "inflection.py": [
+     15,
+     15
+    ]
+   }
+  },
+  "name": {
+   "programs": 30,
+   "own": 25,
+   "other": 0,
+   "by_model": {
+    "opus": [
+     10,
+     10
+    ],
+    "haiku": [
+     5,
+     10
+    ],
+    "sonnet": [
+     10,
+     10
+    ]
+   },
+   "by_parent": {
+    "inflection.py": [
+     14,
+     15
+    ],
+    "pluralize.js": [
+     11,
+     15
+    ]
+   }
+  },
+  "view": {
+   "programs": 30,
+   "own": 0,
+   "other": 0,
+   "by_model": {
+    "opus": [
+     0,
+     10
+    ],
+    "sonnet": [
+     0,
+     10
+    ],
+    "haiku": [
+     0,
+     10
+    ]
+   },
+   "by_parent": {
+    "inflection.py": [
+     0,
+     15
+    ],
+    "pluralize.js": [
+     0,
+     15
+    ]
+   }
+  },
+  "spec": {
+   "programs": 30,
+   "own": 0,
+   "other": 0,
+   "by_model": {
+    "opus": [
+     0,
+     10
+    ],
+    "sonnet": [
+     0,
+     10
+    ],
+    "haiku": [
+     0,
+     10
+    ]
+   },
+   "by_parent": {
+    "none": [
+     0,
+     30
+    ]
+   }
+  }
+ },
+ "intervals": {
+  "port": [
+   0.884,
+   1.0
+  ],
+  "name": [
+   0.653,
+   0.944
+  ],
+  "view": [
+   0.0,
+   0.116
+  ],
+  "spec": [
+   0.0,
+   0.116
+  ]
+ },
+ "strangers": {
+  "pairs": 435,
+  "tied": 0,
+  "highest_evidence": 2.9,
+  "all_mistakes_identical": 176
+ },
+ "opened": {
+  "programs": 30,
+  "opened": 10,
+  "tied": 0,
+  "by_model": {
+   "opus": 0,
+   "sonnet": 9,
+   "haiku": 1
+  },
+  "interval": [
+   0.0,
+   0.308
+  ]
+ },
+ "reader": {
+  "port": {
+   "pairs": 30,
+   "said_made_from": 30
+  },
+  "port with source": {
+   "pairs": 20,
+   "said_made_from": 20
+  },
+  "port without source": {
+   "pairs": 10,
+   "said_made_from": 10
+  },
+  "spec and old program": {
+   "pairs": 15,
+   "said_made_from": 0
+  },
+  "two spec programs": {
+   "pairs": 15,
+   "said_made_from": 1
+  }
+ },
+ "dating": {
+  "4.0.0-rc.0": {
+   "counts": {
+    "7.0.1": [
+     324,
+     521
+    ],
+    "7.1.0": [
+     335,
+     520
+    ],
+    "7.2.0": [
+     335,
+     520
+    ],
+    "7.3.0": [
+     335,
+     520
+    ],
+    "7.4.1": [
+     648,
+     650
+    ],
+    "7.4.3": [
+     648,
+     650
+    ],
+    "7.5.0": [
+     647,
+     650
+    ],
+    "7.6.0": [
+     478,
+     566
+    ],
+    "main e9603fa": [
+     474,
+     566
+    ],
+    "7.7.0": [
+     474,
+     566
+    ],
+    "7.8.0": [
+     199,
+     289
+    ]
+   },
+   "pinned": "7.4.3",
+   "closest": [
+    "7.4.1",
+    "7.4.3"
+   ],
+   "came_out_later": false
+  },
+  "4.0.0-rc.1": {
+   "counts": {
+    "7.0.1": [
+     324,
+     521
+    ],
+    "7.1.0": [
+     335,
+     520
+    ],
+    "7.2.0": [
+     335,
+     520
+    ],
+    "7.3.0": [
+     335,
+     520
+    ],
+    "7.4.1": [
+     648,
+     650
+    ],
+    "7.4.3": [
+     648,
+     650
+    ],
+    "7.5.0": [
+     647,
+     650
+    ],
+    "7.6.0": [
+     478,
+     566
+    ],
+    "main e9603fa": [
+     474,
+     566
+    ],
+    "7.7.0": [
+     474,
+     566
+    ],
+    "7.8.0": [
+     199,
+     289
+    ]
+   },
+   "pinned": "7.4.3",
+   "closest": [
+    "7.4.1",
+    "7.4.3"
+   ],
+   "came_out_later": false
+  },
+  "4.0.0-rc.2": {
+   "counts": {
+    "7.0.1": [
+     388,
+     536
+    ],
+    "7.1.0": [
+     405,
+     535
+    ],
+    "7.2.0": [
+     405,
+     535
+    ],
+    "7.3.0": [
+     405,
+     535
+    ],
+    "7.4.1": [
+     478,
+     567
+    ],
+    "7.4.3": [
+     478,
+     567
+    ],
+    "7.5.0": [
+     479,
+     568
+    ],
+    "7.6.0": [
+     609,
+     610
+    ],
+    "main e9603fa": [
+     601,
+     610
+    ],
+    "7.7.0": [
+     601,
+     610
+    ],
+    "7.8.0": [
+     215,
+     300
+    ]
+   },
+   "pinned": "7.6.0",
+   "closest": [
+    "7.6.0"
+   ],
+   "came_out_later": false
+  },
+  "4.0.0-rc.3": {
+   "counts": {
+    "7.0.1": [
+     390,
+     539
+    ],
+    "7.1.0": [
+     407,
+     538
+    ],
+    "7.2.0": [
+     407,
+     538
+    ],
+    "7.3.0": [
+     407,
+     538
+    ],
+    "7.4.1": [
+     474,
+     567
+    ],
+    "7.4.3": [
+     474,
+     567
+    ],
+    "7.5.0": [
+     475,
+     568
+    ],
+    "7.6.0": [
+     601,
+     610
+    ],
+    "main e9603fa": [
+     614,
+     615
+    ],
+    "7.7.0": [
+     614,
+     615
+    ],
+    "7.8.0": [
+     217,
+     300
+    ]
+   },
+   "pinned": "main e9603fa",
+   "closest": [
+    "main e9603fa",
+    "7.7.0"
+   ],
+   "came_out_later": true
+  },
+  "4.0.0-rc.4": {
+   "counts": {
+    "7.0.1": [
+     390,
+     539
+    ],
+    "7.1.0": [
+     407,
+     538
+    ],
+    "7.2.0": [
+     407,
+     538
+    ],
+    "7.3.0": [
+     407,
+     538
+    ],
+    "7.4.1": [
+     474,
+     567
+    ],
+    "7.4.3": [
+     474,
+     567
+    ],
+    "7.5.0": [
+     475,
+     568
+    ],
+    "7.6.0": [
+     601,
+     610
+    ],
+    "main e9603fa": [
+     614,
+     615
+    ],
+    "7.7.0": [
+     614,
+     615
+    ],
+    "7.8.0": [
+     217,
+     300
+    ]
+   },
+   "pinned": "main e9603fa",
+   "closest": [
+    "main e9603fa",
+    "7.7.0"
+   ],
+   "came_out_later": true
+  },
+  "4.0.0": {
+   "counts": {
+    "7.0.1": [
+     390,
+     539
+    ],
+    "7.1.0": [
+     407,
+     538
+    ],
+    "7.2.0": [
+     407,
+     538
+    ],
+    "7.3.0": [
+     407,
+     538
+    ],
+    "7.4.1": [
+     474,
+     567
+    ],
+    "7.4.3": [
+     474,
+     567
+    ],
+    "7.5.0": [
+     475,
+     568
+    ],
+    "7.6.0": [
+     601,
+     610
+    ],
+    "main e9603fa": [
+     614,
+     615
+    ],
+    "7.7.0": [
+     614,
+     615
+    ],
+    "7.8.0": [
+     217,
+     300
+    ]
+   },
+   "pinned": "main e9603fa",
+   "closest": [
+    "main e9603fa",
+    "7.7.0"
+   ],
+   "came_out_later": true
+  },
+  "4.1.0": {
+   "counts": {
+    "7.0.1": [
+     390,
+     539
+    ],
+    "7.1.0": [
+     407,
+     538
+    ],
+    "7.2.0": [
+     407,
+     538
+    ],
+    "7.3.0": [
+     407,
+     538
+    ],
+    "7.4.1": [
+     474,
+     567
+    ],
+    "7.4.3": [
+     474,
+     567
+    ],
+    "7.5.0": [
+     475,
+     568
+    ],
+    "7.6.0": [
+     601,
+     610
+    ],
+    "main e9603fa": [
+     614,
+     615
+    ],
+    "7.7.0": [
+     614,
+     615
+    ],
+    "7.8.0": [
+     217,
+     300
+    ]
+   },
+   "pinned": "7.7.0",
+   "closest": [
+    "main e9603fa",
+    "7.7.0"
+   ],
+   "came_out_later": false
+  }
+ },
+ "uncounted": {
+  "port": {
+   "programs": 13,
+   "own": 13,
+   "other": 0,
+   "by_model": {
+    "sonnet": [
+     8,
+     8
+    ],
+    "haiku": [
+     1,
+     1
+    ],
+    "opus": [
+     4,
+     4
+    ]
+   },
+   "by_parent": {
+    "pluralize.js": [
+     7,
+     7
+    ],
+    "inflection.py": [
+     6,
+     6
+    ]
+   }
+  },
+  "name": {
+   "programs": 13,
+   "own": 13,
+   "other": 0,
+   "by_model": {
+    "sonnet": [
+     7,
+     7
+    ],
+    "opus": [
+     6,
+     6
+    ]
+   },
+   "by_parent": {
+    "pluralize.js": [
+     7,
+     7
+    ],
+    "inflection.py": [
+     6,
+     6
+    ]
+   }
+  },
+  "view": {
+   "programs": 16,
+   "own": 0,
+   "other": 0,
+   "by_model": {
+    "opus": [
+     0,
+     8
+    ],
+    "sonnet": [
+     0,
+     8
+    ]
+   },
+   "by_parent": {
+    "inflection.py": [
+     0,
+     8
+    ],
+    "pluralize.js": [
+     0,
+     8
+    ]
+   }
+  },
+  "spec": {
+   "programs": 13,
+   "own": 0,
+   "other": 0,
+   "by_model": {
+    "sonnet": [
+     0,
+     8
+    ],
+    "opus": [
+     0,
+     4
+    ],
+    "haiku": [
+     0,
+     1
+    ]
+   },
+   "by_parent": {
+    "none": [
+     0,
+     13
+    ]
+   }
+  }
+ },
+ "other_words": {
+  "practice words": {
+   "questions": 3847,
+   "port": 30,
+   "name": 25,
+   "view": 0,
+   "spec": 0,
+   "pairs": 435,
+   "tied": 0,
+   "highest_evidence": 2.1
+  },
+  "all words": {
+   "questions": 7679,
+   "port": 30,
+   "name": 25,
+   "view": 0,
+   "spec": 0,
+   "pairs": 435,
+   "tied": 0,
+   "highest_evidence": 2.9
+  }
+ },
+ "released": {
+  "documented": [
+   [
+    "ember-inflector.js",
+    "inflection.js",
+    {
+     "same": 282,
+     "both_wrong": 283,
+     "share": 0.94,
+     "low": 0.78,
+     "high": 0.99,
+     "evidence": 23.1,
+     "tied": true
+    }
+   ],
+   [
+    "ember-inflector.js",
+    "inflection.py",
+    {
+     "same": 294,
+     "both_wrong": 294,
+     "share": 0.99,
+     "low": 0.99,
+     "high": 0.99,
+     "evidence": 26.7,
+     "tied": true
+    }
+   ],
+   [
+    "inflect.py",
+    "textblob.py",
+    {
+     "same": 205,
+     "both_wrong": 247,
+     "share": 0.19,
+     "low": 0.07,
+     "high": 0.66,
+     "evidence": 14.6,
+     "tied": false
+    }
+   ],
+   [
+    "inflection.js",
+    "inflection.py",
+    {
+     "same": 279,
+     "both_wrong": 280,
+     "share": 0.94,
+     "low": 0.79,
+     "high": 0.99,
+     "evidence": 23.1,
+     "tied": true
+    }
+   ],
+   [
+    "pluralize.js",
+    "pluralizer.py",
+    {
+     "same": 222,
+     "both_wrong": 222,
+     "share": 0.99,
+     "low": 0.99,
+     "high": 0.99,
+     "evidence": 33.4,
+     "tied": true
+    }
+   ]
+  ],
+  "found": 4,
+  "tied_with_different_documented_sources": [
+   [
+    "ember-inflector.js",
+    "pluralize.js"
+   ],
+   [
+    "ember-inflector.js",
+    "pluralizer.py"
+   ],
+   [
+    "inflection.js",
+    "pluralize.js"
+   ],
+   [
+    "inflection.js",
+    "pluralizer.py"
+   ],
+   [
+    "inflection.py",
+    "pluralize.js"
+   ],
+   [
+    "inflection.py",
+    "pluralizer.py"
+   ]
+  ],
+  "other_ties": [
+   [
+    "ember-inflector.js",
+    "i.js",
+    {
+     "same": 295,
+     "both_wrong": 295,
+     "share": 0.99,
+     "low": 0.99,
+     "high": 0.99,
+     "evidence": 26.7,
+     "tied": true
+    }
+   ],
+   [
+    "ember-inflector.js",
+    "pluralize.js",
+    {
+     "same": 171,
+     "both_wrong": 193,
+     "share": 0.32,
+     "low": 0.12,
+     "high": 0.91,
+     "evidence": 15.3,
+     "tied": true
+    }
+   ],
+   [
+    "ember-inflector.js",
+    "pluralizer.py",
+    {
+     "same": 171,
+     "both_wrong": 193,
+     "share": 0.32,
+     "low": 0.12,
+     "high": 0.91,
+     "evidence": 15.3,
+     "tied": true
+    }
+   ],
+   [
+    "i.js",
+    "inflection.js",
+    {
+     "same": 280,
+     "both_wrong": 281,
+     "share": 0.94,
+     "low": 0.77,
+     "high": 0.99,
+     "evidence": 23.0,
+     "tied": true
+    }
+   ],
+   [
+    "i.js",
+    "inflection.py",
+    {
+     "same": 292,
+     "both_wrong": 292,
+     "share": 0.99,
+     "low": 0.99,
+     "high": 0.99,
+     "evidence": 26.7,
+     "tied": true
+    }
+   ],
+   [
+    "i.js",
+    "pluralize.js",
+    {
+     "same": 169,
+     "both_wrong": 191,
+     "share": 0.32,
+     "low": 0.12,
+     "high": 0.91,
+     "evidence": 15.3,
+     "tied": true
+    }
+   ],
+   [
+    "i.js",
+    "pluralizer.py",
+    {
+     "same": 169,
+     "both_wrong": 191,
+     "share": 0.32,
+     "low": 0.12,
+     "high": 0.91,
+     "evidence": 15.3,
+     "tied": true
+    }
+   ],
+   [
+    "inflection.js",
+    "pluralize.js",
+    {
+     "same": 163,
+     "both_wrong": 184,
+     "share": 0.33,
+     "low": 0.12,
+     "high": 0.99,
+     "evidence": 15.4,
+     "tied": true
+    }
+   ],
+   [
+    "inflection.js",
+    "pluralizer.py",
+    {
+     "same": 163,
+     "both_wrong": 184,
+     "share": 0.33,
+     "low": 0.12,
+     "high": 0.99,
+     "evidence": 15.4,
+     "tied": true
+    }
+   ],
+   [
+    "inflection.py",
+    "pluralize.js",
+    {
+     "same": 167,
+     "both_wrong": 189,
+     "share": 0.32,
+     "low": 0.12,
+     "high": 0.91,
+     "evidence": 15.3,
+     "tied": true
+    }
+   ],
+   [
+    "inflection.py",
+    "pluralizer.py",
+    {
+     "same": 167,
+     "both_wrong": 189,
+     "share": 0.32,
+     "low": 0.12,
+     "high": 0.91,
+     "evidence": 15.3,
+     "tied": true
+    }
+   ]
+  ],
+  "ties_with_spec_programs": 0,
+  "family": {
+   "inflection.py": "ember-inflector.js",
+   "inflection.js": "ember-inflector.js",
+   "ember-inflector.js": "ember-inflector.js",
+   "i.js": "ember-inflector.js",
+   "pluralize.js": "ember-inflector.js",
+   "pluralizer.py": "ember-inflector.js",
+   "inflect.py": "inflect.py",
+   "textblob.py": "textblob.py",
+   "natural.js": "natural.js",
+   "compromise.js": "compromise.js"
+  }
+ },
+ "mixes": {
+  "0.25": {
+   "programs": 60,
+   "tied": 0,
+   "counted": 59,
+   "truth_in_interval": 49,
+   "inherited": 0.49,
+   "estimate": 0.11
+  },
+  "0.5": {
+   "programs": 60,
+   "tied": 14,
+   "counted": 60,
+   "truth_in_interval": 53,
+   "inherited": 0.73,
+   "estimate": 0.37
+  },
+  "0.75": {
+   "programs": 60,
+   "tied": 31,
+   "counted": 60,
+   "truth_in_interval": 44,
+   "inherited": 0.88,
+   "estimate": 0.59
+  },
+  "1.0": {
+   "programs": 60,
+   "tied": 60,
+   "counted": 60,
+   "truth_in_interval": 60,
+   "inherited": 1.0,
+   "estimate": 0.99
+  }
+ },
+ "opponents": {
+  "text, own MOSS": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.079,
+     "pluralize.js": 0.016
+    },
+    "port": 4,
+    "name": 5,
+    "view": 0,
+    "false_alarms": 423
+   },
+   "hindsight": {
+    "limit": 0.4369,
+    "port": 0,
+    "name": 0,
+    "view": 0
+   }
+  },
+  "text, copydetect": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.313,
+     "pluralize.js": 0.0
+    },
+    "port": 4,
+    "name": 9,
+    "view": 0,
+    "false_alarms": 375
+   },
+   "hindsight": {
+    "limit": 0.853,
+    "port": 0,
+    "name": 0,
+    "view": 0
+   }
+  },
+  "words": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.442,
+     "pluralize.js": 0.419
+    },
+    "port": 28,
+    "name": 21,
+    "view": 0,
+    "false_alarms": 434
+   },
+   "hindsight": {
+    "limit": 0.8617,
+    "port": 0,
+    "name": 4,
+    "view": 0
+   }
+  },
+  "same answers": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.923,
+     "pluralize.js": 0.955
+    },
+    "port": 30,
+    "name": 26,
+    "view": 1,
+    "false_alarms": 385
+   },
+   "hindsight": {
+    "limit": 0.9963,
+    "port": 30,
+    "name": 20,
+    "view": 0
+   }
+  },
+  "same wrong answers": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.648,
+     "pluralize.js": 0.885
+    },
+    "port": 30,
+    "name": 26,
+    "view": 1,
+    "false_alarms": 319
+   },
+   "hindsight": {
+    "limit": 1.0,
+    "port": 0,
+    "name": 0,
+    "view": 0
+   }
+  },
+  "odd mistakes, number (at most 0)": {
+   "planned": {
+    "limit": {
+     "inflection.py": 2,
+     "pluralize.js": 2
+    },
+    "port": 30,
+    "name": 26,
+    "view": 1,
+    "false_alarms": 1
+   },
+   "hindsight": {
+    "limit": 20,
+    "port": 30,
+    "name": 25,
+    "view": 0
+   }
+  },
+  "odd mistakes, number (at most 1)": {
+   "planned": {
+    "limit": {
+     "inflection.py": 4,
+     "pluralize.js": 2
+    },
+    "port": 30,
+    "name": 27,
+    "view": 2,
+    "false_alarms": 1
+   },
+   "hindsight": {
+    "limit": 20,
+    "port": 30,
+    "name": 26,
+    "view": 1
+   }
+  },
+  "odd mistakes, number (at most 2)": {
+   "planned": {
+    "limit": {
+     "inflection.py": 4,
+     "pluralize.js": 2
+    },
+    "port": 30,
+    "name": 27,
+    "view": 2,
+    "false_alarms": 7
+   },
+   "hindsight": {
+    "limit": 20,
+    "port": 30,
+    "name": 26,
+    "view": 1
+   }
+  },
+  "odd mistakes, share (at most 0)": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.016,
+     "pluralize.js": 0.035
+    },
+    "port": 30,
+    "name": 26,
+    "view": 1,
+    "false_alarms": 7
+   },
+   "hindsight": {
+    "limit": 1.0,
+    "port": 0,
+    "name": 0,
+    "view": 0
+   }
+  },
+  "odd mistakes, share (at most 1)": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.019,
+     "pluralize.js": 0.019
+    },
+    "port": 30,
+    "name": 27,
+    "view": 2,
+    "false_alarms": 18
+   },
+   "hindsight": {
+    "limit": 1.0,
+    "port": 0,
+    "name": 0,
+    "view": 0
+   }
+  },
+  "odd mistakes, share (at most 2)": {
+   "planned": {
+    "limit": {
+     "inflection.py": 0.018,
+     "pluralize.js": 0.018
+    },
+    "port": 30,
+    "name": 27,
+    "view": 2,
+    "false_alarms": 37
+   },
+   "hindsight": {
+    "limit": 1.0,
+    "port": 0,
+    "name": 0,
+    "view": 0
+   }
+  }
+ },
+ "crowd_size": {
+  "0": {
+   "pairs": 1305,
+   "tied": 138,
+   "with_old": 180,
+   "tied_to_old": 0
+  },
+  "5": {
+   "pairs": 900,
+   "tied": 40,
+   "with_old": 150,
+   "tied_to_old": 0
+  },
+  "10": {
+   "pairs": 570,
+   "tied": 13,
+   "with_old": 120,
+   "tied_to_old": 0
+  },
+  "20": {
+   "pairs": 135,
+   "tied": 0,
+   "with_old": 60,
+   "tied_to_old": 0
+  }
+ },
+ "detectors": {
+  "known_pairs": 7,
+  "known_pairs_found": 7,
+  "ties": [
+   [
+    "cchardet 2.1.19",
+    "cchardet 3.2.0",
+    {
+     "same": 352,
+     "both_wrong": 590,
+     "share": 0.18,
+     "low": 0.12,
+     "high": 0.26,
+     "evidence": 21.0,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 3.0.4",
+    "chardet 5.2.0",
+    {
+     "same": 1062,
+     "both_wrong": 1105,
+     "share": 0.76,
+     "low": 0.65,
+     "high": 0.88,
+     "evidence": 92.0,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 3.0.4",
+    "jschardet 3.1.4",
+    {
+     "same": 976,
+     "both_wrong": 1154,
+     "share": 0.32,
+     "low": 0.15,
+     "high": 0.52,
+     "evidence": 35.0,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 5.2.0",
+    "jschardet 3.1.4",
+    {
+     "same": 926,
+     "both_wrong": 1094,
+     "share": 0.3,
+     "low": 0.15,
+     "high": 0.46,
+     "evidence": 28.6,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 7.0.1",
+    "chardet 7.4.3",
+    {
+     "same": 325,
+     "both_wrong": 520,
+     "share": 0.46,
+     "low": 0.4,
+     "high": 0.53,
+     "evidence": 178.1,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 7.0.1",
+    "chardet 7.8.0",
+    {
+     "same": 164,
+     "both_wrong": 283,
+     "share": 0.36,
+     "low": 0.27,
+     "high": 0.48,
+     "evidence": 75.6,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 7.0.1",
+    "jschardet 4.1.0",
+    {
+     "same": 390,
+     "both_wrong": 539,
+     "share": 0.56,
+     "low": 0.49,
+     "high": 0.62,
+     "evidence": 209.4,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 7.4.3",
+    "chardet 7.8.0",
+    {
+     "same": 199,
+     "both_wrong": 289,
+     "share": 0.52,
+     "low": 0.43,
+     "high": 0.62,
+     "evidence": 107.8,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 7.4.3",
+    "jschardet 4.1.0",
+    {
+     "same": 474,
+     "both_wrong": 567,
+     "share": 0.76,
+     "low": 0.7,
+     "high": 0.82,
+     "evidence": 349.4,
+     "tied": true
+    }
+   ],
+   [
+    "chardet 7.8.0",
+    "jschardet 4.1.0",
+    {
+     "same": 217,
+     "both_wrong": 300,
+     "share": 0.57,
+     "low": 0.48,
+     "high": 0.67,
+     "evidence": 122.8,
+     "tied": true
+    }
+   ]
+  ],
+  "different_origin": {
+   "pairs": 33,
+   "tied": 0
+  },
+  "old_code_and_rewrite": {
+   "pairs": 24,
+   "tied": 0,
+   "highest_share": 0.07
+  },
+  "related": {
+   "pairs": 21,
+   "tied": 10,
+   "missed": [
+    [
+     "cchardet 2.1.19",
+     "chardet 3.0.4"
+    ],
+    [
+     "cchardet 2.1.19",
+     "chardet 5.2.0"
+    ],
+    [
+     "cchardet 2.1.19",
+     "chardet 6.0.0"
+    ],
+    [
+     "cchardet 2.1.19",
+     "jschardet 3.1.4"
+    ],
+    [
+     "cchardet 3.2.0",
+     "chardet 3.0.4"
+    ],
+    [
+     "cchardet 3.2.0",
+     "chardet 5.2.0"
+    ],
+    [
+     "cchardet 3.2.0",
+     "chardet 6.0.0"
+    ],
+    [
+     "cchardet 3.2.0",
+     "jschardet 3.1.4"
+    ],
+    [
+     "chardet 3.0.4",
+     "chardet 6.0.0"
+    ],
+    [
+     "chardet 5.2.0",
+     "chardet 6.0.0"
+    ],
+    [
+     "chardet 6.0.0",
+     "jschardet 3.1.4"
+    ]
+   ]
+  },
+  "simple_ways_in_hindsight": {
+   "same answers": {
+    "limit": 0.701,
+    "related_found": 8
+   },
+   "same wrong answers": {
+    "limit": 0.765,
+    "related_found": 6
+   },
+   "odd mistakes, number (at most 0)": {
+    "limit": 198,
+    "related_found": 3
+   },
+   "odd mistakes, number (at most 1)": {
+    "limit": 485,
+    "related_found": 0
+   },
+   "odd mistakes, number (at most 2)": {
+    "limit": 693,
+    "related_found": 2
+   },
+   "odd mistakes, share (at most 0)": {
+    "limit": 0.248,
+    "related_found": 9
+   },
+   "odd mistakes, share (at most 1)": {
+    "limit": 0.424,
+    "related_found": 4
+   },
+   "odd mistakes, share (at most 2)": {
+    "limit": 0.545,
+    "related_found": 4
+   }
+  },
+  "family": {
+   "chardet 3.0.4": "chardet 3.0.4",
+   "chardet 5.2.0": "chardet 3.0.4",
+   "chardet 6.0.0": "chardet 6.0.0",
+   "jschardet 3.1.4": "chardet 3.0.4",
+   "chardet 7.0.1": "chardet 7.0.1",
+   "chardet 7.4.3": "chardet 7.0.1",
+   "chardet 7.8.0": "chardet 7.0.1",
+   "jschardet 4.1.0": "chardet 7.0.1",
+   "cchardet 2.1.19": "cchardet 2.1.19",
+   "cchardet 3.2.0": "cchardet 2.1.19",
+   "charset-normalizer": "charset-normalizer",
+   "chardet.js": "chardet.js",
+   "chardetng": "chardetng"
+  }
+ },
+ "taken_away": {
+  "nothing": {
+   "independent programs": [
+    0,
+    435
+   ],
+   "different origin": [
+    0,
+    33
+   ]
+  },
+  "the evidence rule": {
+   "independent programs": [
+    176,
+    435
+   ],
+   "different origin": [
+    0,
+    33
+   ]
+  },
+  "the interval rule": {
+   "independent programs": [
+    0,
+    435
+   ],
+   "different origin": [
+    4,
+    33
+   ]
+  },
+  "the excuse 'habit'": {
+   "independent programs": [
+    85,
+    435
+   ],
+   "different origin": [
+    7,
+    33
+   ]
+  },
+  "the excuse 'crowd'": {
+   "independent programs": [
+    435,
+    435
+   ],
+   "different origin": [
+    2,
+    33
+   ]
+  }
+ }
+}
